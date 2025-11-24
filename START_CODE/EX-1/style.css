@@ -1,0 +1,38 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.contianer {
+  padding: 20px;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3,1fr);
+  grid-template-rows: repeat(4,1fr);
+  background-color: black;
+  height: 100vh;
+}
+
+.contianer div {
+  color: white;
+  background-color: rgb(37, 134, 231)
+}
+
+.a {
+  grid-column: 1/4;
+}
+
+.b{
+  grid-row: 2/4;
+}
+
+.e {
+  grid-column: 2/4;
+}
+
+.f {
+  grid-column: 1/4;
+}
+
